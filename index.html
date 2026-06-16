@@ -1,0 +1,1185 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>The Chef's Pizzeria | Artisan Firewood Edition</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+scroll-behavior:smooth;
+}
+
+:root{
+--red:#C0392B;
+--cream:#FFF8F0;
+--charcoal:#1E1E1E;
+--cheese:#F4C542;
+--olive:#556B2F;
+--white:#ffffff;
+}
+
+body{
+font-family:'Poppins',sans-serif;
+background:var(--cream);
+overflow-x:hidden;
+color:var(--charcoal);
+}
+
+nav{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+padding:22px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:rgba(30,30,30,.95);
+backdrop-filter:blur(15px);
+z-index:9999;
+}
+
+.logo{
+font-family:'Cinzel',serif;
+font-size:2rem;
+font-weight:800;
+color:var(--cheese);
+}
+
+nav ul{
+display:flex;
+list-style:none;
+gap:35px;
+}
+
+nav ul a{
+text-decoration:none;
+color:white;
+font-weight:600;
+}
+
+/* HERO */
+
+.hero{
+min-height:100vh;
+display:grid;
+grid-template-columns:1.1fr .9fr;
+align-items:center;
+padding:140px 8% 80px;
+background:
+linear-gradient(
+135deg,
+#1E1E1E,
+#2A2A2A
+);
+}
+
+.hero-content h1{
+font-family:'Cinzel',serif;
+font-size:6rem;
+line-height:.95;
+color:white;
+margin-bottom:25px;
+}
+
+.hero-content h1 span{
+color:var(--cheese);
+}
+
+.hero-content p{
+max-width:650px;
+line-height:2;
+color:#ddd;
+margin-bottom:35px;
+}
+
+.hero-buttons{
+display:flex;
+gap:20px;
+flex-wrap:wrap;
+}
+
+.primary-btn{
+padding:18px 40px;
+background:var(--red);
+color:white;
+text-decoration:none;
+border-radius:50px;
+font-weight:700;
+}
+
+.secondary-btn{
+padding:18px 40px;
+border:2px solid var(--cheese);
+color:var(--cheese);
+text-decoration:none;
+border-radius:50px;
+font-weight:700;
+}
+
+.hero-image{
+position:relative;
+}
+
+.hero-image img{
+width:100%;
+height:700px;
+object-fit:cover;
+border-radius:40px;
+box-shadow:0 30px 60px rgba(0,0,0,.35);
+}
+
+.fire-badge{
+position:absolute;
+top:25px;
+right:25px;
+background:var(--red);
+color:white;
+padding:15px 25px;
+border-radius:20px;
+font-weight:700;
+}
+
+/* CHEF SECTION */
+
+.chef-welcome{
+padding:120px 8%;
+background:white;
+}
+
+.section-title{
+text-align:center;
+margin-bottom:70px;
+}
+
+.section-title h2{
+font-family:'Cinzel',serif;
+font-size:4.5rem;
+}
+
+.section-title span{
+color:var(--red);
+}
+
+.chef-layout{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:70px;
+align-items:center;
+}
+
+.chef-layout img{
+width:100%;
+height:650px;
+object-fit:cover;
+border-radius:35px;
+}
+
+.chef-content p{
+line-height:2;
+margin-bottom:25px;
+}
+
+.chef-note{
+background:#FFF4E8;
+padding:30px;
+border-left:5px solid var(--red);
+border-radius:15px;
+}
+
+/* PIZZA HIGHLIGHTS */
+
+.pizza-highlights{
+padding:120px 8%;
+background:#FFF8F0;
+}
+
+.highlight-grid{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:25px;
+}
+
+.highlight-card{
+background:white;
+padding:20px;
+border-radius:25px;
+text-align:center;
+box-shadow:0 10px 25px rgba(0,0,0,.08);
+}
+
+.highlight-card img{
+width:100%;
+height:220px;
+object-fit:cover;
+border-radius:18px;
+margin-bottom:15px;
+}
+
+.highlight-card h3{
+color:var(--red);
+}
+
+.location-strip{
+padding:80px 8%;
+background:
+linear-gradient(
+135deg,
+var(--red),
+#8E2B21
+);
+color:white;
+text-align:center;
+}
+
+.location-strip h2{
+font-family:'Cinzel',serif;
+font-size:3rem;
+margin-bottom:20px;
+}
+
+.location-strip p{
+line-height:2;
+}
+
+@media(max-width:1000px){
+
+.hero,
+.chef-layout{
+grid-template-columns:1fr;
+}
+
+.hero-content h1{
+font-size:4rem;
+}
+
+.highlight-grid{
+grid-template-columns:1fr;
+}
+
+nav ul{
+display:none;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<nav>
+
+<div class="logo">
+🍕 The Chef's Pizzeria
+</div>
+
+<ul>
+
+<li><a href="#pizza">Pizza Lab</a></li>
+<li><a href="#menu">Menu</a></li>
+<li><a href="#contact">Contact</a></li>
+
+</ul>
+
+</nav>
+
+<section class="hero">
+
+<div class="hero-content">
+
+<h1>
+
+WOOD FIRED
+<span>PIZZA</span>
+
+</h1>
+
+<p>
+
+Experience handcrafted artisan pizzas baked to perfection.
+Fresh ingredients, premium cheese and authentic Italian
+flavors come together at The Chef's Pizzeria.
+
+</p>
+
+<div class="hero-buttons">
+
+<a href="#menu" class="primary-btn">
+Explore Menu
+</a>
+
+<a href="tel:07509834000" class="secondary-btn">
+Call Now
+</a>
+
+</div>
+
+</div>
+
+<div class="hero-image">
+
+<img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=1400&q=80">
+
+<div class="fire-badge">
+
+🔥 Wood Fired
+
+</div>
+
+</div>
+
+</section>
+
+<section class="chef-welcome">
+
+<div class="section-title">
+
+<h2>
+
+👨‍🍳 Chef's
+<span>Welcome</span>
+
+</h2>
+
+</div>
+
+<div class="chef-layout">
+
+<img src="https://images.unsplash.com/photo-1552566626-52f8b828add9?auto=format&fit=crop&w=1400&q=80">
+
+<div class="chef-content">
+
+<p>
+
+At The Chef's Pizzeria, every pizza is crafted with
+care using fresh vegetables, premium cheese and
+authentic recipes inspired by traditional Italian cuisine.
+
+</p>
+
+<div class="chef-note">
+
+🍕 Fresh Dough Daily<br><br>
+
+🧀 Premium Cheese Blend<br><br>
+
+🔥 Authentic Firewood Taste<br><br>
+
+🌿 Farm Fresh Ingredients
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="pizza-highlights">
+
+<div class="section-title">
+
+<h2>
+
+🍕 Pizza
+<span>Highlights</span>
+
+</h2>
+
+</div>
+
+<div class="highlight-grid">
+
+<div class="highlight-card">
+
+<img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=1200&q=80">
+
+<h3>Margherita Pizza</h3>
+
+</div>
+
+<div class="highlight-card">
+
+<img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=1200&q=80">
+
+<h3>Farmhouse Pizza</h3>
+
+</div>
+
+<div class="highlight-card">
+
+<img src="https://images.unsplash.com/photo-1594007654729-407eedc4be65?auto=format&fit=crop&w=1200&q=80">
+
+<h3>Veggie Supreme</h3>
+
+</div>
+
+<div class="highlight-card">
+
+<img src="https://images.unsplash.com/photo-1571407970349-bc81e7e96d47?auto=format&fit=crop&w=1200&q=80">
+
+<h3>Cheese Burst</h3>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="location-strip">
+
+<h2>
+
+📍 Visit The Chef's Pizzeria
+
+</h2>
+
+<p>
+
+9, Annapurna Rd,<br>
+Silver Oaks Colony, Chanakyapuri,<br>
+Indore, Madhya Pradesh 452009
+
+<br><br>
+
+📞 07509834000
+
+</p>
+
+</section>
+
+<!-- PART A2 STARTS HERE -->
+
+<section id="pizza" class="pizza-lab">
+
+<div class="lab-header">
+
+<h2>
+
+🧀 Pizza
+<span>Lab</span>
+
+</h2>
+
+<p>
+
+Where every pizza begins with handcrafted dough,
+premium toppings and authentic Italian inspiration.
+
+</p>
+
+</div>
+
+<div class="lab-grid">
+
+<div class="lab-card">
+<h3>🍕 Margherita Pizza</h3>
+<p>Classic cheese and tomato perfection.</p>
+</div>
+
+<div class="lab-card">
+<h3>🌽 Corn Pizza</h3>
+<p>Sweet corn loaded with mozzarella.</p>
+</div>
+
+<div class="lab-card">
+<h3>🥬 Veggie Supreme</h3>
+<p>Fresh vegetables and signature sauce.</p>
+</div>
+
+<div class="lab-card">
+<h3>🧀 Cheese Burst Pizza</h3>
+<p>Extra cheesy indulgence.</p>
+</div>
+
+<div class="lab-card">
+<h3>🍄 Farmhouse Pizza</h3>
+<p>Loaded with farm fresh toppings.</p>
+</div>
+
+<div class="lab-card">
+<h3>👨‍🍳 Chef Special Pizza</h3>
+<p>House-crafted premium favorite.</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="signature-pizzas">
+
+<div class="signature-left">
+
+<img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=1400&q=80">
+
+</div>
+
+<div class="signature-right">
+
+<h2>
+
+🔥 Signature
+<span>Pizzas</span>
+
+</h2>
+
+<p>
+
+Experience our most loved artisan pizzas baked with
+fresh dough, rich sauces and premium cheese blends.
+
+</p>
+
+<div class="signature-list">
+
+<div>🍕 Margherita</div>
+<div>🍕 Farmhouse</div>
+<div>🍕 Veggie Supreme</div>
+<div>🍕 Corn Delight</div>
+<div>🍕 Cheese Burst</div>
+<div>🍕 Chef Special</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="italian-street">
+
+<div class="street-content">
+
+<h2>
+
+🇮🇹 Italian
+<span>Street</span>
+
+</h2>
+
+<p>
+
+Inspired by the lively streets of Italy, our kitchen
+brings together authentic flavors and handcrafted recipes
+for an unforgettable dining experience.
+
+</p>
+
+<div class="street-features">
+
+<div>🍅 Fresh Tomato Sauces</div>
+<div>🧀 Imported Cheese Blends</div>
+<div>🌿 Garden Fresh Vegetables</div>
+<div>🔥 Stone Baked Goodness</div>
+
+</div>
+
+</div>
+
+<div class="street-image">
+
+<img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=1400&q=80">
+
+</div>
+
+</section>
+
+<section class="live-kitchen">
+
+<div class="kitchen-box">
+
+<h2>
+
+🔥 Live
+<span>Kitchen</span>
+
+</h2>
+
+<p>
+
+Watch your favorite pizzas prepared fresh with
+premium ingredients and baked to perfection.
+
+</p>
+
+<a href="tel:07509834000" class="kitchen-btn">
+
+Book A Table
+
+</a>
+
+</div>
+
+</section>
+
+<style>
+
+/* PIZZA LAB */
+
+.pizza-lab{
+padding:120px 8%;
+background:#ffffff;
+}
+
+.lab-header{
+text-align:center;
+margin-bottom:70px;
+}
+
+.lab-header h2{
+font-family:'Cinzel',serif;
+font-size:5rem;
+}
+
+.lab-header span{
+color:var(--red);
+}
+
+.lab-grid{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:25px;
+}
+
+.lab-card{
+background:#FFF4E8;
+padding:35px;
+border-radius:25px;
+text-align:center;
+}
+
+.lab-card h3{
+color:var(--red);
+margin-bottom:15px;
+}
+
+/* SIGNATURE */
+
+.signature-pizzas{
+padding:120px 8%;
+background:#FFF8F0;
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:70px;
+align-items:center;
+}
+
+.signature-left img{
+width:100%;
+height:700px;
+object-fit:cover;
+border-radius:35px;
+}
+
+.signature-right h2{
+font-family:'Cinzel',serif;
+font-size:5rem;
+margin-bottom:25px;
+}
+
+.signature-right span{
+color:var(--red);
+}
+
+.signature-right p{
+line-height:2;
+margin-bottom:30px;
+}
+
+.signature-list{
+display:grid;
+grid-template-columns:repeat(2,1fr);
+gap:15px;
+}
+
+.signature-list div{
+background:white;
+padding:18px;
+border-radius:15px;
+}
+
+/* ITALIAN STREET */
+
+.italian-street{
+padding:120px 8%;
+background:white;
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:70px;
+align-items:center;
+}
+
+.street-content h2{
+font-family:'Cinzel',serif;
+font-size:5rem;
+margin-bottom:25px;
+}
+
+.street-content span{
+color:var(--red);
+}
+
+.street-content p{
+line-height:2;
+margin-bottom:30px;
+}
+
+.street-features{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:15px;
+}
+
+.street-features div{
+background:#FFF4E8;
+padding:18px;
+border-radius:15px;
+}
+
+.street-image img{
+width:100%;
+height:650px;
+object-fit:cover;
+border-radius:35px;
+}
+
+/* LIVE KITCHEN */
+
+.live-kitchen{
+padding:150px 8%;
+text-align:center;
+
+background:
+linear-gradient(
+rgba(0,0,0,.75),
+rgba(0,0,0,.75)
+),
+url('https://images.unsplash.com/photo-1514326640560-7d063ef2aed5?auto=format&fit=crop&w=1800&q=80');
+
+background-size:cover;
+background-position:center;
+}
+
+.kitchen-box{
+max-width:900px;
+margin:auto;
+color:white;
+}
+
+.kitchen-box h2{
+font-family:'Cinzel',serif;
+font-size:5rem;
+margin-bottom:25px;
+}
+
+.kitchen-box span{
+color:var(--cheese);
+}
+
+.kitchen-box p{
+line-height:2;
+margin-bottom:35px;
+}
+
+.kitchen-btn{
+display:inline-block;
+padding:18px 45px;
+background:var(--red);
+color:white;
+text-decoration:none;
+border-radius:50px;
+font-weight:700;
+}
+
+@media(max-width:1000px){
+
+.lab-grid,
+.signature-pizzas,
+.signature-list,
+.italian-street,
+.street-features{
+grid-template-columns:1fr;
+}
+
+.lab-header h2,
+.signature-right h2,
+.street-content h2,
+.kitchen-box h2{
+font-size:3rem;
+}
+
+}
+
+</style>
+
+<!-- PART B STARTS HERE -->
+
+<section id="menu" class="menu-board">
+
+<div class="menu-header">
+
+<h2>
+
+🍕 Pizza
+<span>Menu Board</span>
+
+</h2>
+
+<p>
+
+Crafted with fresh ingredients, premium cheese and
+authentic Italian flavors.
+
+</p>
+
+</div>
+
+<div class="menu-grid">
+
+<div class="menu-card">
+
+<h3>🍕 Classic Pizzas</h3>
+
+<div class="menu-item"><span>Margherita Pizza</span><span>₹199</span></div>
+<div class="menu-item"><span>Corn Pizza</span><span>₹229</span></div>
+<div class="menu-item"><span>Cheese Pizza</span><span>₹249</span></div>
+<div class="menu-item"><span>Capsicum Pizza</span><span>₹239</span></div>
+<div class="menu-item"><span>Veggie Pizza</span><span>₹259</span></div>
+
+</div>
+
+<div class="menu-card">
+
+<h3>🔥 Signature Pizzas</h3>
+
+<div class="menu-item"><span>Farmhouse Pizza</span><span>₹299</span></div>
+<div class="menu-item"><span>Veggie Supreme</span><span>₹329</span></div>
+<div class="menu-item"><span>Cheese Burst Pizza</span><span>₹349</span></div>
+<div class="menu-item"><span>Loaded Veg Pizza</span><span>₹379</span></div>
+<div class="menu-item"><span>Chef Special Pizza</span><span>₹399</span></div>
+
+</div>
+
+<div class="menu-card">
+
+<h3>🧀 Extra Toppings</h3>
+
+<div class="menu-item"><span>Extra Cheese</span><span>₹60</span></div>
+<div class="menu-item"><span>Sweet Corn</span><span>₹40</span></div>
+<div class="menu-item"><span>Jalapenos</span><span>₹50</span></div>
+<div class="menu-item"><span>Paneer Cubes</span><span>₹70</span></div>
+<div class="menu-item"><span>Olives</span><span>₹60</span></div>
+
+</div>
+
+<div class="menu-card">
+
+<h3>🥤 Beverages</h3>
+
+<div class="menu-item"><span>Cold Coffee</span><span>₹99</span></div>
+<div class="menu-item"><span>Chocolate Shake</span><span>₹129</span></div>
+<div class="menu-item"><span>Vanilla Shake</span><span>₹119</span></div>
+<div class="menu-item"><span>Soft Drink</span><span>₹49</span></div>
+<div class="menu-item"><span>Mineral Water</span><span>₹20</span></div>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="pizza-gallery">
+
+<div class="gallery-title">
+
+<h2>
+
+📸 Artisan
+<span>Gallery</span>
+
+</h2>
+
+</div>
+
+<div class="gallery-grid">
+
+<img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=1200&q=80">
+
+<img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=1200&q=80">
+
+<img src="https://images.unsplash.com/photo-1594007654729-407eedc4be65?auto=format&fit=crop&w=1200&q=80">
+
+<img src="https://images.unsplash.com/photo-1571407970349-bc81e7e96d47?auto=format&fit=crop&w=1200&q=80">
+
+</div>
+
+</section>
+
+<section id="contact" class="reservation-section">
+
+<div class="reservation-card">
+
+<h2>
+
+🍽️ Reserve
+<span>Your Table</span>
+
+</h2>
+
+<p>
+
+9, Annapurna Rd,<br>
+Silver Oaks Colony, Chanakyapuri,<br>
+Indore, Madhya Pradesh 452009
+
+</p>
+
+<br>
+
+<p>
+
+📞 07509834000
+
+</p>
+
+<div class="reservation-buttons">
+
+<a href="tel:07509834000" class="call-btn">
+
+Call Now
+
+</a>
+
+<a href="https://wa.me/917509834000" class="book-btn">
+
+Book Table
+
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+<h2>
+
+🍕 The Chef's Pizzeria
+
+</h2>
+
+<p>
+
+Authentic Italian Flavors • Artisan Pizzas • Firewood Experience
+
+</p>
+
+</footer>
+
+<a href="tel:07509834000" class="floating-call">
+
+📞
+
+</a>
+
+<style>
+
+/* MENU BOARD */
+
+.menu-board{
+padding:120px 8%;
+background:#ffffff;
+}
+
+.menu-header{
+text-align:center;
+margin-bottom:70px;
+}
+
+.menu-header h2{
+font-family:'Cinzel',serif;
+font-size:5rem;
+}
+
+.menu-header span{
+color:var(--red);
+}
+
+.menu-header p{
+margin-top:20px;
+}
+
+.menu-grid{
+display:grid;
+grid-template-columns:repeat(2,1fr);
+gap:25px;
+}
+
+.menu-card{
+background:#FFF4E8;
+padding:30px;
+border-radius:25px;
+}
+
+.menu-card h3{
+color:var(--red);
+margin-bottom:20px;
+}
+
+.menu-item{
+display:flex;
+justify-content:space-between;
+padding:12px 0;
+border-bottom:1px dashed #d8d8d8;
+}
+
+/* GALLERY */
+
+.pizza-gallery{
+padding:120px 8%;
+background:#FFF8F0;
+}
+
+.gallery-title{
+text-align:center;
+margin-bottom:60px;
+}
+
+.gallery-title h2{
+font-family:'Cinzel',serif;
+font-size:5rem;
+}
+
+.gallery-title span{
+color:var(--red);
+}
+
+.gallery-grid{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:25px;
+}
+
+.gallery-grid img{
+width:100%;
+height:320px;
+object-fit:cover;
+border-radius:25px;
+}
+
+/* RESERVATION */
+
+.reservation-section{
+padding:120px 8%;
+background:white;
+}
+
+.reservation-card{
+max-width:900px;
+margin:auto;
+padding:70px;
+background:#FFF4E8;
+border-radius:35px;
+text-align:center;
+}
+
+.reservation-card h2{
+font-family:'Cinzel',serif;
+font-size:4rem;
+margin-bottom:20px;
+}
+
+.reservation-card span{
+color:var(--red);
+}
+
+.reservation-buttons{
+margin-top:35px;
+display:flex;
+justify-content:center;
+gap:20px;
+flex-wrap:wrap;
+}
+
+.call-btn{
+padding:18px 40px;
+background:var(--red);
+color:white;
+text-decoration:none;
+border-radius:50px;
+font-weight:700;
+}
+
+.book-btn{
+padding:18px 40px;
+background:var(--charcoal);
+color:white;
+text-decoration:none;
+border-radius:50px;
+font-weight:700;
+}
+
+/* FOOTER */
+
+footer{
+background:var(--charcoal);
+padding:60px;
+text-align:center;
+color:white;
+}
+
+footer h2{
+font-family:'Cinzel',serif;
+font-size:3rem;
+margin-bottom:15px;
+color:var(--cheese);
+}
+
+.floating-call{
+position:fixed;
+right:25px;
+bottom:25px;
+width:70px;
+height:70px;
+border-radius:50%;
+background:var(--red);
+display:flex;
+justify-content:center;
+align-items:center;
+text-decoration:none;
+font-size:28px;
+z-index:999;
+}
+
+@media(max-width:1000px){
+
+.menu-grid,
+.gallery-grid{
+grid-template-columns:1fr;
+}
+
+.menu-header h2,
+.gallery-title h2,
+.reservation-card h2{
+font-size:3rem;
+}
+
+}
+
+</style>
+
+</body>
+</html>
